@@ -557,14 +557,13 @@ function App() {
             ×
           </button>
           <div className="video-popup-enter w-full max-w-4xl overflow-hidden rounded-[28px] border border-white/15 bg-[#f7f3e9] shadow-[0_35px_100px_rgba(0,0,0,.55)]">
-            <iframe
-              className="aspect-video w-full bg-black"
-              src="https://www.youtube.com/embed/4Ym8Q9Atsf0?si=u9d7FPbmURvv0O8S&autoplay=1&mute=1&rel=0"
-              title="সবার বাংলাদেশের জন্য বিশেষ বার্তা"
-              frameBorder="0"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-              referrerPolicy="strict-origin-when-cross-origin"
-              allowFullScreen
+            <video
+              src="/pm-video.mp4"
+              className="aspect-video w-full bg-black object-contain"
+              controls
+              autoPlay
+              muted
+              playsInline
             />
             <div className="flex items-center justify-between gap-4 p-5 md:px-7">
               <div>
